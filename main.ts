@@ -5,7 +5,9 @@
 // session expiring to $MAKEFUN_OUTPUT_DIR/entry.txt (the file the
 // sealed gate reads). The line: an hour spent filling out a form,
 // one click on submit, and the page smiles back that your session
-// has expired.
+// has expired. The sting is the order: the work first, the verdict
+// after — the page waits until you are done to tell you none of it
+// counted, which is why everyone who has lived it winces.
 //
 // Deterministic by design: no clock, no randomness, no network, no
 // input files. Two runs produce byte-identical output.
